@@ -1,0 +1,62 @@
+# Pastas do Visual Studio
+.vs/
+.vscode/
+
+# Arquivos de build
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ll]og/
+[Ll]ogs/
+
+# Arquivos pessoais do usuário
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Resultados de testes
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+
+# Cache e arquivos temporários
+*.log
+*.tmp
+*.cache
+*.pdb
+*.ilk
+*.obj
+*.pch
+*.vspscc
+*_i.c
+*_p.c
+
+# Pacotes NuGet
+*.nupkg
+*.snupkg
+packages/
+!**/[Pp]ackages/build/
+
+# Backups do designer
+*.Designer.cs.bak
+Backup*/
+UpgradeLog*.XML
+
+# ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# Arquivos do sistema
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Publicação
+publish/
+*.pubxml
+*.publishproj
