@@ -59,6 +59,7 @@
             btnVerificar.TextAlign = ContentAlignment.BottomCenter;
             btnVerificar.TextImageRelation = TextImageRelation.ImageAboveText;
             btnVerificar.UseVisualStyleBackColor = false;
+            btnVerificar.Click += btnVerificar_Click;
             // 
             // btnLimpar
             // 
